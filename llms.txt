@@ -6,7 +6,7 @@ This repository contains the source and generated artwork for my GitHub profile.
 
 ## Profile and portfolio
 
-- [Portfolio](https://efebedelcigil.github.io/en/): All projects, publications, contact information and more.
+- [Portfolio](https://efebedelcigil.com): All projects, publications, contact information and more.
 - [GitHub profile](https://github.com/efebedelcigil): Public repositories and current profile.
 - [LinkedIn](https://www.linkedin.com/in/efevarolbedelcigil/): Professional profile.
 - [Profile README](https://raw.githubusercontent.com/efebedelcigil/efebedelcigil/main/README.md): Current generated landing page.
