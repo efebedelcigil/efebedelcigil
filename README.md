@@ -4,7 +4,7 @@
 
 <p align="left"><a href="https://github.com/efebedelcigil"><picture><img src="assets/social-github.svg?v=9ef9feacc138" width="138" alt="GitHub"></picture></a> <a href="https://www.linkedin.com/in/efevarolbedelcigil/"><picture><img src="assets/social-linkedin.svg?v=b4b9eb33e22e" width="138" alt="LinkedIn"></picture></a></p>
 
-<p align="center"><a href="https://efebedelcigil.github.io/en/"><picture><source media="(max-width: 600px)" srcset="assets/portfolio-mobile.svg?v=8053729ef748"><img src="assets/portfolio.svg?v=3022f068038a" width="1120" alt="Explore My Portfolio: All Projects, Publications, Contact Info. and More"></picture></a></p>
+<p align="center"><a href="https://efebedelcigil.com"><picture><source media="(max-width: 600px)" srcset="assets/portfolio-mobile.svg?v=8053729ef748"><img src="assets/portfolio.svg?v=3022f068038a" width="1120" alt="Explore My Portfolio: All Projects, Publications, Contact Info. and More"></picture></a></p>
 
 <p align="center"><picture><img src="assets/heading-working.svg?v=a4734479ef67" width="1120" alt="Working Areas"></picture><br><picture><source media="(max-width: 600px)" srcset="assets/focus-mobile.svg?v=c8a88dd0cd15"><img src="assets/focus.svg?v=74f3f4fb3973" width="1120" alt="Working Areas: Control Systems, Robotics, Embedded Systems, Power Electronics, Mechatronics, IoT, Circuit Design, 3d Printing"></picture></p>
 
