@@ -14,9 +14,9 @@
 
 <p align="center"><picture><img src="assets/heading-exploring.svg?v=20ac3e154d44" width="1120" alt="Interested in Exploring"></picture><br><picture><source media="(max-width: 600px)" srcset="assets/exploring-mobile.svg?v=848e82bed4d8"><img src="assets/exploring.svg?v=f271661851da" width="1120" alt="Interested in Exploring. Areas: DSP, PLC &amp; Automation, Renewable Energy, HVAC Systems, Data Center Design &amp; Operations. Tools and Methods: Raspberry Pi, MQTT, OpenSCAD"></picture></p>
 
-<p align="center"><picture><img src="assets/heading-contribution.svg?v=16a992a3457a" width="1120" alt="Contribution Circuit"></picture><br><picture><img src="assets/contribution.svg?v=8e74d002f041" width="1120" alt="Public Contribution Circuit. Live Data Refreshed Periodically."></picture></p>
+<p align="center"><picture><img src="assets/heading-contribution.svg?v=16a992a3457a" width="1120" alt="Contribution Circuit"></picture><br><picture><img src="assets/contribution.svg?v=e83c61f3de55" width="1120" alt="Public Contribution Circuit. Live Data Refreshed Periodically."></picture></p>
 
-<p align="center"><picture><img src="assets/activity.svg?v=553ee75a17cd" width="1120" alt="Public Activity: 588 Commits, 7 Issues, 30 Pull Requests, 1 Reviews, 2 Repositories"></picture></p>
+<p align="center"><picture><img src="assets/activity.svg?v=22370e5b5d4b" width="1120" alt="Public Activity: 588 Commits, 9 Issues, 30 Pull Requests, 1 Reviews, 1 Repositories"></picture></p>
 
 <p align="center"><picture><img src="assets/heading-languages.svg?v=ee6532919594" width="1120" alt="Most Used Languages"></picture><br><picture><img src="assets/profile-cards.svg?v=d02f639b4b5a" width="1120" alt="Public Project Language Distribution By Source Code Bytes."></picture></p>
 
