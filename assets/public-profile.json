@@ -747,7 +747,7 @@
     "2026-12-19": 0,
     "2026-12-26": 2
   },
-  "calendar_fetched": "2026-12-26T15:38:32.651808+00:00",
+  "calendar_fetched": "2026-12-26T19:44:38.755845+00:00",
   "repos": [
     {
       "name": "assembly-full-adder",
@@ -778,7 +778,7 @@
       "description": "Open-source replacement for the Casper Excalibur Control Center (tested on G870 / Tongfang JS970, Windows 11): modes, keyboard lighting, temperatures, graphics mode, idle-heat fixes. Not affiliated with Casper.",
       "html_url": "https://github.com/efebedelcigil/nextcalibur-control-center",
       "language": null,
-      "stargazers_count": 1,
+      "stargazers_count": 2,
       "fork": false
     },
     {
@@ -809,7 +809,7 @@
       "description": "Open-source replacement for the Casper Excalibur Control Center (tested on G870 / Tongfang JS970, Windows 11): modes, keyboard lighting, temperatures, graphics mode, idle-heat fixes. Not affiliated with Casper.",
       "html_url": "https://github.com/efebedelcigil/nextcalibur-control-center",
       "language": null,
-      "stargazers_count": 1,
+      "stargazers_count": 2,
       "fork": false,
       "languages": {}
     },
