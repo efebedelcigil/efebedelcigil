@@ -1,5 +1,5 @@
 {
-  "fetched": "2027-01-01",
+  "fetched": "2027-01-02",
   "source": "Public calendar, public repository metadata and languages; contribution types filtered by public repository.",
   "days": {
     "2025-12-28": 0,
@@ -371,7 +371,8 @@
     "2026-12-05": 1,
     "2026-12-12": 0,
     "2026-12-19": 0,
-    "2026-12-26": 1
+    "2026-12-26": 1,
+    "2027-01-02": 0
   },
   "day_counts": {
     "2025-12-28": 0,
@@ -743,9 +744,10 @@
     "2026-12-05": 2,
     "2026-12-12": 0,
     "2026-12-19": 0,
-    "2026-12-26": 2
+    "2026-12-26": 2,
+    "2027-01-02": 0
   },
-  "calendar_fetched": "2027-01-01T23:45:37.425296+00:00",
+  "calendar_fetched": "2027-01-02T03:44:27.098405+00:00",
   "repos": [
     {
       "name": "assembly-full-adder",
